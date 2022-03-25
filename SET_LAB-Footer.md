@@ -1,1 +1,0 @@
-This is SET_LAB Footer
